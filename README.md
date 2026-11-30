@@ -1,0 +1,1 @@
+# blog-pre-publish-check
